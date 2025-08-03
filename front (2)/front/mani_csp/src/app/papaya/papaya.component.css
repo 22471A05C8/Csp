@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  
+  box-sizing: border-box;
+  font-family: 'Poppins',sans-serif;
+}
+
+.para{
+    font-size: 20px;
+    margin-left: 50px;
+    margin-right: 50px;  
+    font-family:Verdana, Geneva, Tahoma, sans-serif; 
+}
+
+
+
+
+
+.main-page{
+    background-image: url("https://www.gannett-cdn.com/-mm-/b2b05a4ab25f4fca0316459e1c7404c537a89702/c=0-0-1365-768/local/-/media/2019/06/10/USATODAY/usatsports/247WallSt.com-247WS-553012-papaya.jpg?width=3200&height=1680&fit=crop");
+    background-size:cover;
+    height:60vh;
+    background-position: center;
+}
+
+h1{
+  text-align:center;
+  color:white;
+  font-size:40px;
+  padding-top:175px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  text-decoration: wavy;
+ 
+}
+
+.p1{
+  margin-top: -20%;
+  padding: 9%;
+  padding-left: 30%;
+}
+
+
+
+
+
+body {
+  font-family: Arial, sans-serif;
+  
+  margin: 0;
+  padding: 0;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+th, td {
+  padding: 10px;
+  text-align: center;
+}

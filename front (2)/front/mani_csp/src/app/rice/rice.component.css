@@ -1,0 +1,83 @@
+.main-page{
+    background-image: url("https://www.haifa-group.com/sites/default/files/styles/small_banner_1400/public/2024-03/Rice%2520banner.png?itok=FxaQctsJ");
+    background-size:cover;
+    height:60vh;
+    background-position: center;
+}
+
+h1{
+    text-align:center;
+    color:black;
+    font-size:40px;
+    padding-top:179px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-decoration: wavy;
+   
+}
+
+.heading{
+    font-size: 20px;
+    margin-left: 50px;
+    margin-right: 50px;  
+    font-family:Verdana, Geneva, Tahoma, sans-serif; 
+}
+
+.s1{
+    font-size: 20px;
+    margin-left: 50px;
+    margin-right: 50px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: lighter;
+}
+
+.para{
+    font-size: 20px;
+    margin-left: 50px;
+    margin-right: 50px;  
+    font-family:Verdana, Geneva, Tahoma, sans-serif; 
+}
+
+.img11{
+    padding: 25px;
+}
+
+.img21{
+  padding: 25px;  
+}
+
+.img31{
+    padding-right: 25px;
+}
+
+.pad1{
+    margin-top: -17%;
+    padding: 10%;    
+}
+
+.img41{
+    margin-top: -7%;
+    padding-left: -10%;
+}
+
+.img51{
+    margin-top: -7%;
+}
+.pad2{
+    margin-top: -18%;
+    padding:10%;
+    padding-left: 12%;
+}
+
+.img61{
+    margin-top: -7%;
+}
+
+.pad3{
+    margin-top: -17%;
+    padding: 10%;
+}
+
+.pad4{
+    margin-top: -19%;
+    padding: 10%;  
+}

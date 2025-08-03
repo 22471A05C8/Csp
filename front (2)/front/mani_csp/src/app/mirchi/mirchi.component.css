@@ -1,0 +1,30 @@
+.main-page{
+    background-image: url("https://media.licdn.com/dms/image/C4D22AQFzTsj-1RTXtw/feedshare-shrink_800/0/1628692157861?e=2147483647&v=beta&t=LEGskguPHr3CyBV6YQbvlcUtcZL2C_Ou75AUq6xPFu8");
+    background-size:cover;
+    height:60vh;
+    
+    background-position: center;
+}
+
+
+
+.container1 {
+                display: flex;
+                background-color: aliceblue;
+                font-size: medium;
+                align-items: center; /* Center items vertically */
+            }
+            .container1 img {
+                margin-right: 30px; /* Space between image and text */
+            }
+            .container2 {
+                display: flex;
+                background-color: aliceblue;
+                font-size: medium;
+                flex-direction: row-reverse;
+                align-items: center; /* Center items vertically */
+            }
+            .container2 img {
+                margin-right: 30px; /* Space between image and text */
+            }
+

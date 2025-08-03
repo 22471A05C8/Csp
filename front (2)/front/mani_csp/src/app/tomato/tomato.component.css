@@ -1,0 +1,88 @@
+.main-page{
+    background-image: url("https://static.independent.co.uk/2023/02/21/14/21144058-5e7500a4-510e-4d4a-b8db-ab4c7789f562.jpg");
+    background-size:cover;
+    height:60vh;
+    background-position: center;
+}
+
+
+.y-axis{
+    padding-left:10%;
+   
+}
+
+.img1{
+    padding-left: 60%;
+    margin-top: -15%;
+
+}
+.x-axis{
+   padding-left: 29%;
+   margin-top:-3%;
+}
+
+.stg1{
+    margin-top:-8%;
+    padding-left: 20%;
+    font-size: 80%;
+}
+
+.stg2{
+    margin-top:-10%;
+    padding-left: 20%;
+    font-size: 80%;
+}
+
+.stg3{
+    margin-top:-15%;
+    padding-left: 20%;
+    font-size: 80%;
+}
+
+.stg4{
+    margin-top:-15%;
+    padding-left: 20%;
+    font-size: 80%;
+}
+
+h1{
+    text-align:center;
+    color:black;
+    font-size:40px;
+    padding-top:179px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-decoration: wavy;
+   
+}
+
+.para{
+    font-size: 20px;
+    margin-left: 50px;
+    margin-right: 50px;  
+    font-family:Verdana, Geneva, Tahoma, sans-serif; 
+}
+
+.s1{
+    font-size: 20px;
+    margin-left: 50px;
+    margin-right: 50px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: lighter;
+}
+
+.img1{
+    background-size:cover;
+    padding:30px;
+    padding-left: 210px;
+}
+
+.heading{
+    font-size: 20px;
+    margin-left: 50px;
+    margin-right: 50px;  
+    font-family:Verdana, Geneva, Tahoma, sans-serif; 
+}
+
+.img2{
+    padding-left: 20px;
+}
